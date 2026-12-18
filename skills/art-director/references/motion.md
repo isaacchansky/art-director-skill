@@ -2,9 +2,27 @@
 
 Read this before building any design that will be seen in a browser: pages, app screens, prototypes. Static posters and print skip it. Every number here is a Default (see SKILL.md, "How to read this skill"); reduced motion and "nothing starts hidden" are Musts.
 
-**Scope.** Marketing pages and sites get §§ 2–3: the baseline and one signature moment. App screens, dashboards and flows get **interaction motion only**: hover, press, state changes, popovers and dialogs (§ 2's last three items and § 6's interface moves). No signature moment, and no scroll reveals on screens people use every day. Adapted from Emil Kowalski's skills (MIT, see `LICENSE-emil-skills.txt`) and taste-skill's motion references.
+**Scope.** Marketing pages and sites get the baseline (§ 2) plus whatever their **motion level** allows (§ 0): set pieces (§ 3) and interactions (§§ 6, 6b). App screens, dashboards and flows get **interaction motion only**: hover, press, state changes, popovers and dialogs (§ 2's last three items and § 6's interface moves). No signature moment, and no scroll reveals on screens people use every day. Adapted from Emil Kowalski's skills (MIT, see `LICENSE-emil-skills.txt`) and taste-skill's motion references.
 
-A design feels lifeless when nothing answers the reader and nothing on the page is worth remembering. It feels cheap when everything moves the same way. The fix for both is the same structure: **a small baseline on every page, one signature moment, and every move chosen because the content asks for it.**
+A design feels lifeless when nothing answers the reader and nothing on the page is worth remembering. It feels cheap when everything moves the same way. The fix for both is the same structure: **a small baseline on every page, set pieces and interactions sized by the motion level (§ 0), and every move chosen because the content asks for it.**
+
+## 0. Motion levels (marketing pages and sites)
+
+The level is chosen in the question card (SKILL.md) or set by the brief. When several directions are built, give each a different level. Name the level in the direction line, on the token sheet and in the handover.
+
+| Level | What the page gets | Suits |
+|---|---|---|
+| **Quiet** | The baseline (§ 2) only: an opening move, a few reveals, hover and press. No signature moment. | Dense information, utility pages, a brief that asks for calm |
+| **Kinetic** | The baseline, plus one small set piece (a third of a screen to a screen) and one interaction from § 6b. | Most product and service pages |
+| **Cinematic** | The baseline, plus a full signature moment (§ 3) held for 1–3 screens, one smaller set piece elsewhere, and one or two interactions from § 6b. | Brand, hospitality, food and drink, launches, anything with a story turn |
+| **Immersive** | The baseline, plus two or three set pieces (the signature moment held for up to 6 screens) and two or three interactions from § 6b. It may also use a layered parallax hero, a shader or WebGL hero where the Design type allows shaders, a scroll-scrubbed image sequence, transitions between page artboards, and an optional sound toggle (off by default). | Flagship sites, launches, portfolios, places people want to explore |
+
+At every level:
+- **Scroll jacking is out** (§ 7).
+- **Words people stop to read never move,** and the main action is never inside a set piece.
+- **Reduced motion, the canvas view, phones and exports** get the complete content as a static composition.
+- **Set pieces sit apart:** at least one plain section between any two of them.
+- **Each set piece uses the client's own content** (their product, place, process or words). If the content can't carry another set piece, drop to the level below and say so.
 
 ## 1. The test every move must pass
 
@@ -38,12 +56,12 @@ Check each candidate move against all four questions. Expect to reject most of t
 - **Press feedback:** `transform: scale(0.97)` over 100–160 ms on buttons and pressable cards.
 - **States:** tabs, accordions and menus 150–250 ms; they close faster than they open (about 120 ms).
 
-## 3. The signature moment (one per marketing page or site)
+## 3. The signature moment (Cinematic and Immersive; a smaller one at Kinetic)
 
-Reveals show how a page is built, but nobody remembers them. Every marketing page and site, a quiet one included, gets **one moment people remember**. App screens and dashboards don't. It lives on the section where the offer changes something: the story's turn, as named by the story shape (`story.md`), and it uses the client's own content: clay becoming a bowl, a cancelled slot filled from the waitlist, a route drawn across a map.
+Reveals show how a page is built, but nobody remembers them. From Kinetic up, a marketing page or site gets **one moment people remember**, at the size its level allows (§ 0). App screens and dashboards don't. It lives on the section where the offer changes something: the story's turn, as named by the story shape (`story.md`), and it uses the client's own content: clay becoming a bowl, a cancelled slot filled from the waitlist, a route drawn across a map.
 
 - **Size.** It changes at least half the screen. A 120 px card moving inside a 1280 px page doesn't count.
-- **Length.** It holds 1–3 screens of scrolling, with something new on every screen: one screen for one gesture, about a screen per step.
+- **Length.** At Cinematic it holds 1–3 screens of scrolling; at Immersive, up to 6. Something new arrives on every screen: one screen for one gesture, about a screen per step (1.5 at most).
 - **What it is made of.** A line of type, the object itself, or a picture. Never an interface element blown up into a slab.
 - **Kinds that hold up** (choose by the content, not by novelty):
   - **Held picture with chapters:** a picture 50–55% of the width stays put while 3–4 short chapters scroll past, and the picture changes with each chapter (a 500 ms crossfade).
@@ -53,8 +71,8 @@ Reveals show how a page is built, but nobody remembers them. Every marketing pag
   - **Sheet rises:** the hero picture holds while the next section slides up over it, with a straight top edge.
   - **Object assembles:** a product's parts come together one beat at a time, one word per beat.
   - **Growing line:** a 2 px line drawn by the scroll from the hero to the first real sentence.
-- **Everything else stays at the baseline.** At most one more small set piece, in another third of the page, with a plain section between.
-- **The hero takes only its entrance** when the page has a signature moment: no loop or tilt in the hero itself.
+- **Everything else follows the level** (§ 0): further set pieces only as the level allows, each in another part of the page, with a plain section between.
+- **The hero takes only its entrance** when the page has a signature moment: no loop or tilt in the hero itself. At Immersive, the hero itself may be a set piece (a layered parallax, a shader, a scroll-scrubbed sequence); then it counts as one of the two or three.
 
 ## 4. Choreography (when several things move together)
 
@@ -106,14 +124,37 @@ Each move lists what the content must have and what it must never be used for. I
 | Popover grows from its trigger (`transform-origin` at the trigger) | A menu or popover tied to a button | Dialogs, which stay centred |
 | Direction-aware slide (forward goes left, back goes right) | Steps the user moves through | Sibling tabs |
 
+## 6b. Interactions beyond hover
+
+Interactions that let the reader do something: drag, scrub, point, explore. From Kinetic up, choose by the content, as in § 6. Each needs keyboard and touch equivalents, a visible hint the first time ("Drag to compare"), and a static fallback that shows the same information.
+
+| Interaction | The content needs | Never for |
+|---|---|---|
+| Drag to scrub (a handle moves through states: before/after, seasons, vintages) | 3 or more states of the same subject | Two unrelated pictures |
+| Cursor spotlight or flashlight (a soft circle reveals a dark photo or a second layer) | A dark, detailed photo with something worth finding | Text, phones (show the full image instead) |
+| Drag-to-explore strip (a horizontal row the reader drags or swipes; the page still scrolls normally) | 6 or more items with pictures (wines, rooms, works) | Fewer than five items; hiding the main action |
+| Scroll-scrubbed image sequence (frames tied to scroll position inside a sticky stage) | A real process or object turning (a pour, a bottle rotating, a harvest day) | Decoration; more than one per page |
+| Explorable map or plan (hover or tap a zone to see its detail) | A real place with named parts (rows, blocks, rooms) | Places without detail to show |
+| Spin or pick a wheel (tasting wheel, flavour picker, menu builder) | A set of 5–12 related choices that change a result | Navigation |
+| Text that reacts to the cursor (letters lean, weight or width shifts on a variable font) | One display line in the hero or a set piece | Body text, buttons, anything read twice |
+| Magnetic main button (moves 4–8 px toward the cursor) | The one main action, desktop only | More than one element per page |
+| Tilt card or object (rotates 4–8° with the cursor, with a light sheen) | A product, bottle, card or print | Text blocks, phones |
+| Transition between page artboards (shared element grows into the next page) | A gallery or list that opens into detail pages | Plain navigation links |
+| Sound toggle (an ambient loop, off until the reader turns it on) | A place or process with real sound (cellar, kitchen, rain) | Autoplay; anything without a visible off switch |
+
 ## 7. Leave out (overused, unless the user asks)
+
+**Never, at any level, even when the user or a reference does it: scroll jacking.** That covers changing how far or fast the page moves per wheel turn or swipe, smooth-scroll libraries that take over the native scroll, snapping the reader to sections, turning vertical scroll into sideways movement for the whole page, and swallowing wheel or touch input until an animation finishes. A held (`position: sticky`) stage that moves with the native scroll, and a strip the reader drags sideways on purpose, are not scroll jacking.
+
+Overused, unless the user asks:
+
 
 - Words lighting up one by one as you scroll (the stock AI trick)
 - Rotating or typed-out headline words, typewriter effects
 - Fade-up on every section, identical stagger on every group, a parent and its children both animating in
 - Bounce or overshoot on interface elements; anything growing from `scale(0)`
-- Parallax on everything; backgrounds that loop; glows or blobs that pulse
-- Taking over the scroll, or pinning a section longer than about one screen per step
+- Parallax on everything (Immersive allows one layered parallax, in the hero or a set piece); backgrounds that loop; glows or blobs that pulse
+- Pinning a section longer than about one screen per step (Immersive: up to 1.5 screens per step, 6 screens in all)
 - Logo marquees used as filler; floating icons; floating cards around a device
 - Hover that lifts cards or adds shadows; hover motion on touch screens
 - Motion on anything keyboard-triggered or used many times a day
@@ -152,7 +193,13 @@ Build rules:
   - Never build markup from script; only toggle state and set custom properties.
 - **Storyboard frames.** Next to a page with a signature moment, add a row of 3–4 small artboards showing the stage at each beat, under a `title1` note naming the moment. Then the moment can be reviewed on the canvas and in a PDF without playing anything.
 - **A film of the moment** (for a pitch, say) is a Motion artifact, made only when the user asks.
-- **Tweaks.** Offer one `data-props` switch, `motion` (`full` | `baseline` | `off`), so the user can compare.
+- **Play button.** Mark every page artboard with a set piece or an § 6b interaction `"is_interactive": true` in `canvas.json`, so it gets a Play button. Say in the handover that motion shows in Play or full window, not on the canvas.
+- **Storyboards are required** for every set piece, not only the signature moment: 3–4 small artboards in a row, one per beat.
+- **Interactions** are built like the signature moment: the static fallback is the default markup, and the interactive version switches on in `componentDidMount` from state, refs and custom properties. Pointer effects sit inside `@media (hover: hover) and (pointer: fine)`. Drag uses pointer events and also works with arrow keys on a focusable `<input type="range">` or real buttons.
+- **Shaders and WebGL** (Immersive) only when the Design type's instructions offer `shaders.md`. Read it first, and keep a still image as the fallback.
+- **Image sequences:** 24–60 frames, uploaded as assets, preloaded after first paint. Draw the frame for the current scroll progress onto one `<canvas>` or swap one `<img>`.
+- **Performance budget:** animate only `transform`, `opacity`, `clip-path` and custom properties. Keep one `requestAnimationFrame` loop per page, and run no work while a set piece is off screen (`IntersectionObserver`). Under 768 px wide, set pieces fall back to their compact layout.
+- **Tweaks.** Offer one `data-props` switch, `motion` (`immersive` | `cinematic` | `kinetic` | `quiet` | `off`; the default is the chosen level, and only levels up to it are listed), so the user can compare.
 
 ## 9. Naming the moves
 
@@ -170,7 +217,9 @@ Common names:
 ## 10. Motion check (part of step 6)
 
 - **The 50th-view test:** would you want to skip it the 50th time you saw it that day? If so, cut it or make it faster.
-- **Marketing pages:** one signature moment, done fully; everything else is the baseline. **App screens:** interaction motion only, nothing on scroll.
+- **Marketing pages:** the level's set pieces and interactions, each done fully and each in Play; everything else is the baseline. **App screens:** interaction motion only, nothing on scroll.
+- **Scroll jacking:** none. Wheel, trackpad, keyboard and touch scrolling move the page exactly as they would with no script.
+- **Each interaction** works with keyboard and touch, shows a hint the first time, and has a static fallback.
 - **No screen in the signature moment is empty** or shows two beats overlapping.
 - **Words people stop to read never move.**
 - **Reduced motion, the canvas view and a PDF export** all show the complete content in reading order.
