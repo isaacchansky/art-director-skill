@@ -1,6 +1,8 @@
 # Motion
 
-Read this before building any design that will be seen in a browser: pages, app screens, prototypes. Static posters and print skip it. Adapted from Emil Kowalski's skills (MIT, see `LICENSE-emil-skills.txt`) and taste-skill's motion references.
+Read this before building any design that will be seen in a browser: pages, app screens, prototypes. Static posters and print skip it. Every number here is a Default (see SKILL.md, "How to read this skill"); reduced motion and "nothing starts hidden" are Musts.
+
+**Scope.** Marketing pages and sites get §§ 2–3: the baseline and one signature moment. App screens, dashboards and flows get **interaction motion only**: hover, press, state changes, popovers and dialogs (§ 2's last three items and § 6's interface moves). No signature moment, and no scroll reveals on screens people use every day. Adapted from Emil Kowalski's skills (MIT, see `LICENSE-emil-skills.txt`) and taste-skill's motion references.
 
 A design feels lifeless when nothing answers the reader and nothing on the page is worth remembering. It feels cheap when everything moves the same way. The fix for both is the same structure: **a small baseline on every page, one signature moment, and every move chosen because the content asks for it.**
 
@@ -21,7 +23,7 @@ Check each candidate move against all four questions. Expect to reject most of t
 3. **Does it fit the time budget?** Interface motion stays under 300 ms. Dialogs, drawers and sheets can take up to 500 ms. Marketing and explanatory moments can run longer.
 4. **Does it help or get in the way?** Data, prices and text people are reading never move for style.
 
-## 2. The baseline (every browser design)
+## 2. The baseline (marketing pages and sites)
 
 - **Opening move.** One entrance that moves the subject (picture, product window or display type) *and* the headline together, finished within about 900 ms. Pick one kind:
   - The picture settles from scale 1.04 to 1 while it fades in.
@@ -30,13 +32,15 @@ Check each candidate move against all four questions. Expect to reject most of t
   - The words fade in while the picture holds still.
 - **Reveals on a third to half of the sections,** never all of them. Reveal only the sections that carry a beat of the story. A reveal is 600–900 ms with 12–16 px of upward travel. Pictures only fade and rise; they never scale or clip as a routine reveal.
 - **One direction and one curve per page.** Everything rises, or everything opens in place. Nothing enters from the side unless the content travels sideways (a timeline, a carousel).
+*Interaction motion (all browser designs, app screens included):*
+
 - **Hover answers in color or fill** (130–150 ms): a button's fill changes, a linked card's border and heading change, a text link draws its underline. Nothing lifts or casts a new shadow. A picture inside a linked card may zoom from 1.02 to 1.06 in its frame. All hover rules sit inside `@media (hover: hover) and (pointer: fine)`.
 - **Press feedback:** `transform: scale(0.97)` over 100–160 ms on buttons and pressable cards.
 - **States:** tabs, accordions and menus 150–250 ms; they close faster than they open (about 120 ms).
 
-## 3. The signature moment (one per page)
+## 3. The signature moment (one per marketing page or site)
 
-Reveals show how a page is built, but nobody remembers them. Every page, a quiet one included, gets **one moment people remember**. It lives on the section where the offer changes something: the story's turn, as named by the story shape (`story.md`), and it uses the client's own content: clay becoming a bowl, a cancelled slot filled from the waitlist, a route drawn across a map.
+Reveals show how a page is built, but nobody remembers them. Every marketing page and site, a quiet one included, gets **one moment people remember**. App screens and dashboards don't. It lives on the section where the offer changes something: the story's turn, as named by the story shape (`story.md`), and it uses the client's own content: clay becoming a bowl, a cancelled slot filled from the waitlist, a route drawn across a map.
 
 - **Size.** It changes at least half the screen. A 120 px card moving inside a 1280 px page doesn't count.
 - **Length.** It holds 1–3 screens of scrolling, with something new on every screen: one screen for one gesture, about a screen per step.
@@ -166,7 +170,7 @@ Common names:
 ## 10. Motion check (part of step 6)
 
 - **The 50th-view test:** would you want to skip it the 50th time you saw it that day? If so, cut it or make it faster.
-- **One signature moment, done fully;** everything else is the baseline.
+- **Marketing pages:** one signature moment, done fully; everything else is the baseline. **App screens:** interaction motion only, nothing on scroll.
 - **No screen in the signature moment is empty** or shows two beats overlapping.
 - **Words people stop to read never move.**
 - **Reduced motion, the canvas view and a PDF export** all show the complete content in reading order.

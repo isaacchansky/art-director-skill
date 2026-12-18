@@ -22,6 +22,7 @@ For each state, decide three things: **what the user sees, what they can do, and
 
 ## On the canvas
 
+- **When.** Build the states row when the request is a flow, an app or a dashboard. For a single mockup screen, offer it in one line at handover instead. The worst-case pass applies to every screen that holds data.
 - **States row.** For each key app screen, add a row of state artboards to its right, under a `title1` note such as "Inbox · states". Always include **empty, loading, error and success**. Add partial, offline, disabled or overflow where the screen has them. Give each artboard a `title` like "Inbox — empty (first use)".
 - **One state switch.** Where one interactive artboard is clearer than many, add a `state` tweak in `data-props` (`default` | `empty` | `loading` | `error` | `success`) and switch it with `<sc-if>`.
 - **Components** (a card, a table, a form) get a single artboard showing their states side by side, labelled.

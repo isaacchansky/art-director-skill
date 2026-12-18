@@ -1,6 +1,6 @@
 # Craft: from a good idea to a finished picture
 
-An idea is not a finished picture yet. This file holds the moves that finish a visual, each with a number to check. Your idea stays yours; these moves are how to carry it out. In a Design canvas everything here is built with inline-styled HTML, CSS and inline SVG inside `<x-dc>`. Pictures you don't draw are real images uploaded to the canvas (SKILL.md step 3b), never empty picture slots.
+An idea is not a finished picture yet. This file holds the moves that finish a visual, each with a number to check. The numbers are Defaults (see SKILL.md, "How to read this skill"): start from them and adapt them to the product, the look and the frame. Your idea stays yours; these moves are how to carry it out. In a Design canvas everything here is built with inline-styled HTML, CSS and inline SVG inside `<x-dc>`. Pictures you don't draw are real images uploaded to the canvas (SKILL.md step 3b), never empty picture slots.
 
 Product views, devices, data pictures, type-led compositions and sections are the bar for every design. Drawn objects, characters and scenes belong only to designs whose picture language is drawn (a game, a mascot app, an illustrated brand). Never put them on a photographic design or in a photograph's place.
 
@@ -33,14 +33,14 @@ Clip art is the sum of these misses: one fill per shape, an even outline, no sha
 
 ## Product views (app windows, screens)
 
-- **Whole screen.** Navigation with six or more destinations, a toolbar that says where you are, a main pane and a detail pane. A single pane on its own is a component, not a screen.
-- **Typical data.** Five to eight rows of data the product would really show (names, paths, times, amounts, states). Rows are 32 to 44 px tall, with 12 to 14 px text in three tones.
+- **Whole screen.** Navigation with the destinations the product really has, a toolbar that says where you are, and the main content (plus a detail pane where the product has one). A single pane on its own is a component, not a screen.
+- **Typical data.** Enough rows to read as real use (often five to eight) of data the product would really show (names, paths, times, amounts, states). Rows are 32 to 44 px tall, with 12 to 14 px text in three tones.
 - **One selected state.** One row is selected and the detail pane explains it.
-- **One focal colour**, used five to eight times. Everything else is ink at three or four strengths.
+- **One focal colour** for what matters (the error, the selection, the next action), from the token sheet. Everything else is ink at three or four strengths.
 - **Micro-detail** under 20 px: counts, avatars, a keyboard hint, a status dot, a mono id, a time.
 - **Nested radii:** inner = outer − gap.
 - **Few lines.** Separate rows by space or a quiet fill. For a floating window, use a 1 px ring at 12 to 15% plus a tight and a wide black shadow (y 30 to 40, blur 60 to 80, 20 to 35%).
-- **Fill the frame.** A window takes 85 to 100% of its container and may be cut by the section's lower edge. A phone in a page is at least 300×600 at 1440 and 75% of its panel's height.
+- **Fill the frame.** Show the view large enough to read: a window usually takes most of its container (often 85 to 100%) and may be cut by the section's lower edge. A phone in a page is at least 300×600 at 1440 and 75% of its panel's height.
 - **Word counts.** A phone screen holds about 45 words and a product window about 110. Stay under 70 and 150.
 
 ## Devices
