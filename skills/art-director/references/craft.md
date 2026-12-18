@@ -59,7 +59,7 @@ Clip art is the sum of these misses: one fill per shape, an even outline, no sha
 ## Type-led compositions
 
 - The largest text is at least 6 times the smallest, with three sizes at most.
-- Above 80 px: line-height 0.88 to 0.96, letter-spacing −0.03 to −0.045em. Set one word apart (italic, or stepped in) so the lines make a gesture.
+- Above 80 px: line-height 0.88 to 0.96, letter-spacing −0.03 to −0.045em. Make the lines a gesture with the line breaks and indents themselves (a second line that steps in, a break that lands on the key word). Never set one word apart in another color, italic, weight, gradient, highlight or underline.
 - Make one dramatic move only.
 - **Optical alignment.** Pull a T or an opening quote mark out by its overhang (4 to 10 px at display sizes) so the stem sits on the margin.
 

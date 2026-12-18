@@ -1,5 +1,5 @@
 ---
-name: art-director
+name: "art-director"
 description: Art direction and finishing rules for Claude Design canvases. Use for landing pages, sites, app screens, posters, social posts or critiques that should not look generic or AI-made.
 ---
 
@@ -196,7 +196,8 @@ Unless the brief or the design system asks for it:
 - Badges and pills, routine arrows after every link, decorative rules, invented logos or "trusted by" walls
 - Cream grounds and serif display used as a reflex
 - Device mockups with cards floating around them, fake status bars, and phones with thick bezels
-- Repeating the brand name as giant decoration, accent italics on one word in every heading
+- Repeating the brand name as giant decoration
+- **One word called out in a headline:** a single word or short phrase in a different color, italic, weight, gradient, highlight, underline or box ("Coffee, roasted *honestly*"). It's a strong AI tell. Headlines are one color and one style; emphasis comes from the words, the size and the line breaks. This applies to every heading, every hero and every direction.
 - Placeholder logos, lorem ipsum, "[Company Name]", and the default cast of names (Priya, Marcus, Acme, Northwind…)
 - Overused motion: words lighting up as you scroll, rotating or typed headline words, fade-up on every section, identical stagger, bounce on interface elements, parallax everywhere, pulsing glows, scroll takeover, logo marquees as filler (full list in `references/motion.md` § 7)
 
@@ -217,7 +218,7 @@ After the canvas is published (the Design type says to save first):
 
 1. **Look at it.** Use the artifact-emulator skill if it is available; otherwise do the Design type's reading check. Judge each artboard at full size and at a quarter size.
 2. At quarter size, check that the dominant element still dominates and that the text reads as a few groups rather than scattered bits.
-3. At full size, check type, crops, line breaks, contrast, overlaps and cut-off text.
+3. At full size, check type, crops, line breaks, contrast, overlaps and cut-off text. Check every heading for a word called out in another color or style (see step 4); if you find one, set the whole heading in one style.
 4. **App screens:** check that each key screen has its states row and survives the worst-case pass, and that every error, empty state and button follows `copy.md` › Interface copy.
 5. Name the **one weakest view** in measurable terms (tones, shadow, size in frame, row count, weights, air) and compare it with a peer reference. Fix that view, then look again.
 6. **Motion check** (`references/motion.md` § 10): the 50th-view test, one signature moment done fully, no empty or overlapping beats, words that people stop to read never move, and the complete content shown under reduced motion and in the canvas view.
