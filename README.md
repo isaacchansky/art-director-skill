@@ -10,8 +10,9 @@ Two Claude skills for designing on Claude Design canvases: designs that don't lo
 ## What `art-director` covers
 
 - **Direction.** A look you can name, a palette and type taken from the subject, and one dominant idea.
+- **References.** Name sites or a mood board and it looks at each one, notes 2–4 signature moves, and combines moves from several into something new, without lifting layouts or words. Commercial typefaces get the nearest Google Fonts match. The references are listed with links on the canvas.
 - **Story shapes** for multi-section pages: *what is / what could be*, *situation → complication → resolution*, *a person's arc*, or *kishōtenketsu* (no invented tension). See [`references/story.md`](skills/art-director/references/story.md).
-- **Motion.** A small baseline on every page, one signature moment on the story's turn, choreography rules, a menu of moves (each with what the content needs), and a list of overused effects to avoid. See [`references/motion.md`](skills/art-director/references/motion.md).
+- **Motion levels.** You pick *Quiet*, *Kinetic*, *Cinematic* or *Immersive*, which sets how many set pieces and interactions a page gets: from a small baseline up to a held signature moment, drag-to-scrub, cursor spotlights and scroll-scrubbed image sequences. Every level keeps keyboard, touch and static fallbacks, and scroll jacking is never allowed. See [`references/motion.md`](skills/art-director/references/motion.md).
 - **Craft.** Measured rules for type, spacing, shadows, product views, charts and photographs. See [`references/craft.md`](skills/art-director/references/craft.md).
 - **Copy.** Plain words with no placeholders; facts the brief doesn't give are filled with realistic samples and flagged in the handover. It also covers interface copy (buttons, errors, empty states) and the common tells of AI-written copy. See [`references/copy.md`](skills/art-director/references/copy.md).
 - **States** for app screens: empty, loading, error, success and more, plus a worst-case data pass. See [`references/states.md`](skills/art-director/references/states.md).
